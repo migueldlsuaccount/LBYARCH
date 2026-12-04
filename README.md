@@ -1,6 +1,6 @@
 # Dot Product Kernel: C vs. x86-64 Assembly (Scalar SIMD)
 
-**Student:** _[your name]_  **Course / Section:** _[course]_  **Date:** _[date]_
+**Student:** Sybingco, Miguel  **Course / Section:** S30E **Date:** DECEMBER 4, 2026
 
 Kernel:
 
