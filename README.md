@@ -11,7 +11,7 @@ sdot = sum_{i=1..n} a_i * b_i = a1*b1 + a2*b2 + ... + an*bn
 A and B are double-precision vectors, `n` is an integer, and `sdot` is a double-precision scalar stored in memory.
 The kernel is implemented twice (C and x86-64 assembly), run from one C main program, timed, and checked for correctness.
 
-**Video demo (source code, compilation, execution of C and x86-64):** _[paste video link here]_
+**Video demo (source code, compilation, execution of C and x86-64):** [https://youtu.be/8kFx5snSKc8](https://youtu.be/8kFx5snSKc8)
 
 ---
 
@@ -79,12 +79,12 @@ store_result:
 - **Only the kernel call is timed**, using `QueryPerformanceCounter` immediately before and after it. Allocation, initialization, and printing are not timed.
 - Each kernel is run **20 times** per vector size; the average (plus min and max) is reported.
 - **Correctness:** the C result is the answer key. The x86-64 result passes if the relative difference is at most 1e-9. The program prints `x86-64 kernel output is CORRECT` or `WRONG`.
-- Vector sizes: n = 2^20, 2^24, and **2^28**. 2^30 was reduced to 2^28 (A and B = 4 GiB total), as allowed by the assignment. _[state your RAM and why 2^30 was not used, e.g. "2^30 needs 16 GiB; this PC has __ GB RAM"]_
+- Vector sizes: n = 2^20, 2^24, and **2^28**. 2^30 was reduced to 2^28 (A and B = 4 GiB total), as allowed by the assignment. It was reduced due to instability when running at 2^30 on my current hardware.
 
 ### Test machine
-- CPU: _[fill in, from Task Manager → Performance → CPU]_
-- RAM: _[fill in]_
-- OS: _[e.g. Windows 10/11]_  Visual Studio version: _[fill in]_
+- CPU: Ryzen 7700X
+- RAM: DDR5 16GB (unstable)
+- OS: Windows 10  Visual Studio version: Insiders 12412.241
 - Compiler settings: Debug = `/Od`; Release = `/O2` (MSVC defaults), platform x64.
 
 ---
