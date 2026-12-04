@@ -93,7 +93,7 @@ store_result:
 
 Both kernels print their result in the same run, and the correctness check is printed under each pair.
 
-### C version output (Debug and Release)
+### Output (Debug and Release)
 **Debug**
 
 ![C output - Debug](screenshots/debug_output.png)
@@ -102,14 +102,6 @@ Both kernels print their result in the same run, and the correctness check is pr
 
 ![C output - Release](screenshots/release_output.png)
 
-### x86-64 version output with correctness check (Debug and Release)
-**Debug**
-
-![x86-64 output - Debug](screenshots/debug_output.png)
-
-**Release**
-
-![x86-64 output - Release](screenshots/release_output.png)
 
 Result values (identical for C and x86-64, difference `|diff| = 0`, in every case reported `CORRECT`):
 
